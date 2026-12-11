@@ -40,6 +40,13 @@ Logistic Regression uses the **Sigmoid Function** to convert predicted values in
 7. Make predictions.
 8. Evaluate model performance.
 
+
+<img width="474" height="254" alt="logi" src="https://github.com/user-attachments/assets/91d3f15f-aa7d-4606-bfb3-c8879f13155f" />
+
+
+
+
+
 ## 📈 Model Evaluation
 The model performance can be evaluated using:
 - Accuracy Score
