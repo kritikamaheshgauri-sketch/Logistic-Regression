@@ -1,7 +1,5 @@
 # Logistic-Regression
 
-# Logistic Regression – Machine Learning
-
 ## 📌 Project Overview
 This project demonstrates the implementation of **Logistic Regression**, a supervised machine learning algorithm used for classification problems. It predicts the probability of an outcome and classifies data into different categories.
 
